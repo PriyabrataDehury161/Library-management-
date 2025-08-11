@@ -31,13 +31,4 @@ Library Collection:
 2 - 1984 (Available)
 ```
 
-## How to Run
-1. Clone this repository  
-   ```bash
-   git clone https://github.com/YOUR_USERNAME/library-management.git
-   ```
-2. Compile and run  
-   ```bash
-   g++ main.cpp -o library
-   ./library
-   ```
+
